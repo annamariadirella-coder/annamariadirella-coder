@@ -1,45 +1,48 @@
 # Hi, I'm Anna 👋
 
-**I turn messy workflows into systems that are easier to use, understand, and scale.**
+**I turn operational headaches into clearer workflows, useful tools and data people can work with.**
 
-I'm a Product & Operations professional in Berlin, currently getting increasingly hands-on with **AI automation, data and cloud engineering**.
+I'm a Product & Operations professional based in Berlin. I like getting to the bottom of how work actually happens: where people lose time, where information gets stuck, and what would make the next step easier.
 
-A lot of what I build starts the same way:
+That curiosity has taken me deeper into automation, data and cloud engineering. I build to connect the business problem with a practical solution — whether that's fewer manual checks, more reliable reporting or a process that's easier to follow.
 
-> “This is annoying. Surely there’s a better way.” 😄
+Most of my projects start with a familiar thought:
 
-Sometimes the answer is an automation. Sometimes it's a data pipeline. Sometimes it's a tiny tool that saves me from checking the same train fare 47 times.
+> “This is annoying. Surely there's a better way.”
 
-## 🛠️ Things I've been building
+Then comes the part I enjoy: understanding the problem, working through the details and making something useful.
+
+## Three projects to explore
 
 ### 🚆 [Fare Signal](https://github.com/annamariadirella-coder/fare-signal)
-I wanted a train ticket under €40 without refreshing the booking site all day. So I built a watcher that checks, verifies and alerts.
+**The problem:** finding a suitable train fare without repeatedly checking the booking site.
 
-### 🎯 [JobOps](https://github.com/annamariadirella-coder/apply-maybe-skip)
-An open-source workspace for a very real operational problem: job searching across too many tabs, trackers and decisions. Discover → evaluate → decide → track.
+I built a watcher that checked for direct trains within my time and budget rules, verified a matching fare and sent a Telegram alert. I bought a ticket, then switched the watcher off. The public project tells that story through a runnable demo with simulated data, including duplicate-alert prevention and a clear stop-after-purchase flow.
 
-### 📖 [Next Chapter](https://github.com/annamariadirella-coder/next-chapter)
-A human-guided workflow for finding relevant roles and creating truthful, evidence-based applications — without turning job hunting into an autonomous black box.
+[Try the demo →](https://annamariadirella-coder.github.io/fare-signal/)
 
 ### 🏗️ [Industrial Insurance Lakehouse](https://github.com/annamariadirella-coder/industrial-insurance-lakehouse-databricks-aws)
-An end-to-end Databricks + AWS lakehouse: Bronze/Silver/Gold architecture, data quality, GDPR-aware processing and analytics-ready outputs.
+**The problem:** turning scattered insurance records into reliable information for operations and reporting.
+
+A Databricks and AWS portfolio project using synthetic insurance data. It takes claims, policies and payments through Bronze, Silver and Gold layers, with data quality checks, GDPR-aware handling and reporting outputs for claims visibility, payment consistency and fraud-risk indicators.
 
 ### ⚡ [Energy Operations Lakehouse](https://github.com/annamariadirella-coder/vattenfall-energy-operations-lakehouse)
-A data engineering project connecting energy operations, lakehouse architecture and business decision support.
+**The problem:** bringing different data sources together to make operational risks and trends easier to see.
 
-## 🧠 What I'm interested in
+A training and portfolio project combining market prices, weather, grid events and asset data in a Databricks lakehouse. It focuses on validated data, business indicators and reporting-ready outputs for energy operations. Inspired by industry use cases; not affiliated with Vattenfall.
 
-**Product Operations · Business Operations · AI & Automation · Data Engineering · Process Design · Making complicated things less complicated**
+## How I approach the work
 
-Tools I'm currently playing with and building around:
+- **Start with the friction.** Understand the people, decisions and constraints before choosing a tool.
+- **Make the information trustworthy.** Check the data, make assumptions visible and document how things work.
+- **Keep the outcome practical.** A useful alert, a clearer handoff or a reliable reporting view should make someone's day easier.
 
-`Python` · `SQL` · `AWS` · `Databricks` · `GitHub Actions` · `Google Apps Script` · `AI workflows`
+My interests sit across **Product & Business Operations · Process Improvement · Automation · Data Engineering**.
+
+Tools I use and explore: `Python` · `SQL` · `AWS` · `Databricks` · `GitHub Actions` · `Google Apps Script` · `AI workflows`
 
 ---
 
-💡 **Current theme:** learning by building things I actually want to use.
+📍 Berlin · [Let's connect on LinkedIn](https://www.linkedin.com/in/annamariadirella/)
 
-📍 Berlin  
-🔗 [LinkedIn](https://www.linkedin.com/in/annamariadirella/)
-
-*More experiments are coming. Some useful. Some slightly overengineered. Probably both.* 😄
+*I enjoy untangling complicated processes. I would still prefer a train ticket that didn't require a side project.*
