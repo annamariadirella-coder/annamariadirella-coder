@@ -4,7 +4,7 @@
 
 I'm a Product & Operations professional based in Berlin. I like getting to the bottom of how work actually happens: where people lose time, where information gets stuck, and what would make the next step easier.
 
-That curiosity has taken me deeper into automation, data and cloud engineering. I build to connect the business problem with a practical solution — whether that's fewer manual checks, more reliable reporting or a process that's easier to follow.
+That curiosity has taken me deeper into automation, data and cloud engineering. I build to connect the business problem with a practical solution - whether that's fewer manual checks, more reliable reporting or a process that's easier to follow.
 
 Most of my projects start with a familiar thought:
 
