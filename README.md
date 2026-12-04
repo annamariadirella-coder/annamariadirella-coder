@@ -12,7 +12,14 @@ Most of my projects start with a familiar thought:
 
 Then comes the part I enjoy: understanding the problem, working through the details and making something useful.
 
-## Three projects to explore
+## Four projects to explore
+
+### 💙 [Bias Hug](https://github.com/annamariadirella-coder/kpop-comfort-pocket)
+**The idea:** a tiny K-pop pick-me-up for a friend on a blue day.
+
+Tap the heart for a favourite idol photo and a little encouragement. Built as an installable web app with optional check-in reminders.
+
+[Watch the demo →](https://annamariadirella-coder.github.io/kpop-comfort-pocket/demo-video.html) · [Open the app →](https://kpop-comfort-pocket.lovable.app)
 
 ### 🚆 [Fare Signal](https://github.com/annamariadirella-coder/fare-signal)
 **The problem:** finding a suitable train fare without repeatedly checking the booking site.
