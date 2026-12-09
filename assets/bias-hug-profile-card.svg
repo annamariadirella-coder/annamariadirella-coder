@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">Bias Hug, a little pocket of K-pop comfort</title>
+<desc id="desc">A blue and lilac project preview with a heart, a friendly encouragement card and a phone-shaped app frame.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eaf4ff"/><stop offset="1" stop-color="#f6efff"/></linearGradient>
+  <linearGradient id="heart" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4f9dff"/><stop offset="1" stop-color="#8265f5"/></linearGradient>
+</defs>
+<rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+<circle cx="1070" cy="180" r="230" fill="#d9e7ff" opacity=".75"/>
+<circle cx="1060" cy="535" r="210" fill="#eadfff" opacity=".72"/>
+<text x="78" y="83" fill="#4266a7" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="3">A LITTLE POCKET OF COMFORT</text>
+<text x="72" y="213" fill="#202d4d" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="800" letter-spacing="-2">BIAS HUG</text>
+<text x="80" y="275" fill="#53658a" font-family="Arial,Helvetica,sans-serif" font-size="26">K-pop encouragement, one tap away.</text>
+<g transform="translate(82 336)">
+  <rect width="222" height="54" rx="27" fill="#536fe1"/>
+  <text x="111" y="35" text-anchor="middle" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700">I FEEL BLUE</text>
+</g>
+<text x="81" y="444" fill="#677699" font-family="Arial,Helvetica,sans-serif" font-size="20">A favourite face. A kind message.</text>
+<text x="81" y="477" fill="#677699" font-family="Arial,Helvetica,sans-serif" font-size="20">A small lift when you need one.</text>
+<g transform="translate(747 53)">
+  <rect x="0" y="0" width="420" height="610" rx="54" fill="#25345a"/>
+  <rect x="15" y="15" width="390" height="580" rx="42" fill="#fff"/>
+  <rect x="155" y="30" width="110" height="10" rx="5" fill="#dfe5f1"/>
+  <text x="210" y="91" text-anchor="middle" fill="#7180a3" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2">YOUR LITTLE BOOST</text>
+  <rect x="52" y="116" width="316" height="248" rx="26" fill="#e7f2ff"/>
+  <circle cx="210" cy="239" r="90" fill="#d4e5ff"/>
+  <path d="M210 287C193 271 151 243 151 211C151 179 190 166 210 196C230 166 269 179 269 211C269 243 227 271 210 287Z" fill="url(#heart)"/>
+  <circle cx="98" cy="155" r="7" fill="#a98cff"/><circle cx="321" cy="317" r="6" fill="#53bce8"/>
+  <text x="210" y="414" text-anchor="middle" fill="#263454" font-family="Georgia,serif" font-size="31">You've got this.</text>
+  <text x="210" y="448" text-anchor="middle" fill="#7884a1" font-family="Arial,Helvetica,sans-serif" font-size="16">Fighting! 화이팅! 🫶</text>
+  <rect x="70" y="489" width="280" height="54" rx="27" fill="#edf1ff"/>
+  <text x="210" y="523" text-anchor="middle" fill="#536fe1" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">ANOTHER LITTLE BOOST</text>
+</g>
+<text x="82" y="647" fill="#7082a8" font-family="Arial,Helvetica,sans-serif" font-size="16">A personal project made with care.</text>
+</svg>
