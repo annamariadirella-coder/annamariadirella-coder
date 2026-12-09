@@ -2,7 +2,7 @@
   <img src="assets/portfolio-banner.svg" alt="Annamaria Dirella. Product and Operations, Automation, Data. I make complex work easier to navigate." width="100%">
 </p>
 
-<h1 align="center">Hi, I'm Anna 👋</h1>
+<h1 align="center">Hi, I'm Annamaria 👋</h1>
 <p align="center"><strong>Product &amp; Operations · Automation · Data</strong><br>Making busywork feel a little less busy</p>
 
 <p align="center">
@@ -15,7 +15,7 @@ I’ve spent 14+ years helping people, processes and products work better togeth
 
 | 💙 [Bias Hug](https://github.com/annamariadirella-coder/kpop-comfort-pocket) | 🚆 [Fare Signal](https://github.com/annamariadirella-coder/fare-signal) |
 | --- | --- |
-| [![Original Bias Hug thumbnail](https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/main/assets/bias-hug-original-thumbnail.svg)](https://github.com/annamariadirella-coder/kpop-comfort-pocket) | [![Original Fare Signal thumbnail](https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/main/assets/fare-signal-original-thumbnail.svg)](https://github.com/annamariadirella-coder/fare-signal) |
+| [<img src="https://raw.githubusercontent.com/annamariadirella-coder/kpop-comfort-pocket/main/videos/bias-hug-thumbnail.png" alt="Original Bias Hug thumbnail" width="420">](https://github.com/annamariadirella-coder/kpop-comfort-pocket) | [<img src="https://raw.githubusercontent.com/annamariadirella-coder/fare-signal/main/assets/video-poster.png" alt="Original Fare Signal thumbnail" width="420">](https://github.com/annamariadirella-coder/fare-signal) |
 | A small pick-me-up for a blue day. Tap for a K-pop photo and a kind message. | A train fare kept climbing, so I made a watcher that sends an alert on Telegram. The public demo uses made-up data. |
 | [Open the app](https://kpop-comfort-pocket.lovable.app) · [Watch the demo](https://annamariadirella-coder.github.io/kpop-comfort-pocket/demo-video.html) | [Try the demo](https://annamariadirella-coder.github.io/fare-signal/) · [Watch the story](https://annamariadirella-coder.github.io/fare-signal/demo-video.html) |
 
