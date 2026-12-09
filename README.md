@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/portfolio-banner.svg" alt="Anna Dirella: practical systems for complex work. Product and Operations, Automation, Data." width="100%">
+  <img src="assets/portfolio-banner.svg" alt="Annamaria Dirella. Product and Operations, Automation, Data. I make complex work easier to navigate." width="100%">
 </p>
 
-<h1 align="center">Hi, I'm Anna 👋</h1>
+<h1 align="center">Hi, I'm Annamaria 👋</h1>
 <p align="center"><strong>Product &amp; Operations · Automation · Data</strong><br>Berlin based, Italian roots</p>
 
 <p align="center">
@@ -17,7 +17,7 @@ Most projects start with a real-life annoyance and end with something you can tr
 
 | 💙 [Bias Hug](https://github.com/annamariadirella-coder/kpop-comfort-pocket) | 🚆 [Fare Signal](https://github.com/annamariadirella-coder/fare-signal) |
 | --- | --- |
-| [![Bias Hug, a little pocket of K-pop comfort](https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/main/assets/bias-hug-profile-card.svg)](https://annamariadirella-coder.github.io/kpop-comfort-pocket/demo-video.html) | [![Fare Signal, a Telegram-style train fare alert demo](https://raw.githubusercontent.com/annamariadirella-coder/fare-signal/main/assets/video-poster.svg)](https://annamariadirella-coder.github.io/fare-signal/demo-video.html) |
+| [![Original Bias Hug thumbnail](https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/main/assets/bias-hug-original-thumbnail.svg)](https://github.com/annamariadirella-coder/kpop-comfort-pocket) | [![Original Fare Signal thumbnail](https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/main/assets/fare-signal-original-thumbnail.svg)](https://github.com/annamariadirella-coder/fare-signal) |
 | A small pick-me-up for a blue day. Tap for a K-pop photo and a kind message. | A train fare kept climbing, so I built a watcher to look for a better option and message me on Telegram. The public demo uses made-up data. |
 | [Open the app](https://kpop-comfort-pocket.lovable.app) · [Watch the demo](https://annamariadirella-coder.github.io/kpop-comfort-pocket/demo-video.html) | [Try the demo](https://annamariadirella-coder.github.io/fare-signal/) · [Watch the story](https://annamariadirella-coder.github.io/fare-signal/demo-video.html) |
 
