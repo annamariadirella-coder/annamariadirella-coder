@@ -3,36 +3,32 @@
 </p>
 
 <h1 align="center">Hi, I'm Annamaria 👋</h1>
-<p align="center"><strong>Product &amp; Operations · Automation · Data</strong><br>Berlin based, Italian roots</p>
+<p align="center"><strong>Product &amp; Operations · Automation · Data</strong><br>Making busywork feel a little less busy</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/annamariadirella/">Let’s connect on LinkedIn</a>
+  <a href="https://www.linkedin.com/in/annamariadirella/">Say hello on LinkedIn</a>
 </p>
 
-I bring 14+ years in Product and Operations, connecting teams, workflows and systems. Now I’m bringing that lens into automation and data: finding where work gets stuck, then building a clearer way forward.
+I’ve spent 14+ years helping people, processes and products work better together. Lately, I’ve been turning everyday frustrations into small, useful projects, from a K-pop pick-me-up to a train fare alert.
 
-Most projects start with a real-life annoyance and end with something you can try: a little K-pop comfort app, a train fare alert or reporting-ready data.
-
-## Featured projects
+## A couple of things I made
 
 | 💙 [Bias Hug](https://github.com/annamariadirella-coder/kpop-comfort-pocket) | 🚆 [Fare Signal](https://github.com/annamariadirella-coder/fare-signal) |
 | --- | --- |
 | [![Original Bias Hug thumbnail](https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/main/assets/bias-hug-original-thumbnail.svg)](https://github.com/annamariadirella-coder/kpop-comfort-pocket) | [![Original Fare Signal thumbnail](https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/main/assets/fare-signal-original-thumbnail.svg)](https://github.com/annamariadirella-coder/fare-signal) |
-| A small pick-me-up for a blue day. Tap for a K-pop photo and a kind message. | A train fare kept climbing, so I built a watcher to look for a better option and message me on Telegram. The public demo uses made-up data. |
+| A small pick-me-up for a blue day. Tap for a K-pop photo and a kind message. | A train fare kept climbing, so I made a watcher that sends an alert on Telegram. The public demo uses made-up data. |
 | [Open the app](https://kpop-comfort-pocket.lovable.app) · [Watch the demo](https://annamariadirella-coder.github.io/kpop-comfort-pocket/demo-video.html) | [Try the demo](https://annamariadirella-coder.github.io/fare-signal/) · [Watch the story](https://annamariadirella-coder.github.io/fare-signal/demo-video.html) |
 
 ## Data projects
 
-- 🏗️ **[Industrial Insurance Lakehouse](https://github.com/annamariadirella-coder/industrial-insurance-lakehouse-databricks-aws)**: synthetic insurance data shaped into quality-checked reporting layers for claims, payments and risk.
-- ⚡ **[Energy Operations Lakehouse](https://github.com/annamariadirella-coder/vattenfall-energy-operations-lakehouse)**: market, weather, grid and asset data brought together for clearer operational signals. Training project, not affiliated with Vattenfall.
+- 🏗️ **[Industrial Insurance Lakehouse](https://github.com/annamariadirella-coder/industrial-insurance-lakehouse-databricks-aws)**: synthetic insurance data shaped into clear reporting layers for claims, payments and risk.
+- ⚡ **[Energy Operations Lakehouse](https://github.com/annamariadirella-coder/vattenfall-energy-operations-lakehouse)**: a training project bringing together market, weather, grid and asset data. Not affiliated with Vattenfall.
 
-## How I work
+## A few things I care about
 
-- Start with the people, decisions and friction.
-- Make assumptions and data quality visible.
-- Build toward a useful next step, from a clear handoff to a trustworthy alert or reporting view.
-
-**Tools I use and explore:** Python · SQL · AWS · Databricks · GitHub Actions · Google Apps Script · AI workflows
+- Making work easier for the people doing it.
+- Keeping the useful details visible.
+- Turning a tangled process into a clear next step.
 
 ---
 
