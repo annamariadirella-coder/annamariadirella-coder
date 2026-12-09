@@ -1,55 +1,37 @@
-# Hi, I'm Anna 👋
+<p align="center">
+  <img src="assets/portfolio-banner.svg" alt="From operational friction to something useful: Product & Operations, Automation, Data" width="100%">
+</p>
 
-**I turn operational headaches into clearer workflows, useful tools and data people can work with.**
+<h1 align="center">Hi, I'm Anna 👋</h1>
+<p align="center"><strong>Product &amp; Operations · Automation · Data</strong><br>Berlin, Germany</p>
 
-I'm a Product & Operations professional based in Berlin. I like getting to the bottom of how work actually happens: where people lose time, where information gets stuck, and what would make the next step easier.
+<p align="center">
+  <a href="https://www.linkedin.com/in/annamariadirella/">Let’s connect on LinkedIn</a>
+</p>
 
-That curiosity has taken me deeper into automation, data and cloud engineering. I build to connect the business problem with a practical solution - whether that's fewer manual checks, more reliable reporting or a process that's easier to follow.
+I like finding the part of work that makes people stop, double-check or chase an update, then shaping a clearer way through it. My projects start with a real question and end with something you can explore: an app, a useful alert or information people can trust.
 
-Most of my projects start with a familiar thought:
+## A couple of projects with a story
 
-> “This is annoying. Surely there's a better way.”
+| 💙 [Bias Hug](https://github.com/annamariadirella-coder/kpop-comfort-pocket) | 🚆 [Fare Signal](https://github.com/annamariadirella-coder/fare-signal) |
+| --- | --- |
+| [![Bias Hug preview](https://raw.githubusercontent.com/annamariadirella-coder/kpop-comfort-pocket/main/videos/bias-hug-thumbnail.png)](https://annamariadirella-coder.github.io/kpop-comfort-pocket/demo-video.html) | [![Fare Signal preview](https://raw.githubusercontent.com/annamariadirella-coder/fare-signal/main/assets/video-poster.svg)](https://annamariadirella-coder.github.io/fare-signal/demo-video.html) |
+| A little K-pop comfort app that began with a friend having a blue day. Tap for an idol photo and an encouraging message. | A train fare kept climbing, so I built a watcher to look for a better option and message me on Telegram. The public demo uses made-up data. |
+| [Open the app](https://kpop-comfort-pocket.lovable.app) · [Watch the demo](https://annamariadirella-coder.github.io/kpop-comfort-pocket/demo-video.html) | [Try the demo](https://annamariadirella-coder.github.io/fare-signal/) · [Watch the story](https://annamariadirella-coder.github.io/fare-signal/demo-video.html) |
 
-Then comes the part I enjoy: understanding the problem, working through the details and making something useful.
+## Data projects
 
-## Four projects to explore
+- 🏗️ **[Industrial Insurance Lakehouse](https://github.com/annamariadirella-coder/industrial-insurance-lakehouse-databricks-aws)** — synthetic insurance data shaped into quality-checked reporting layers for claims, payments and risk.
+- ⚡ **[Energy Operations Lakehouse](https://github.com/annamariadirella-coder/vattenfall-energy-operations-lakehouse)** — market, weather, grid and asset data brought together for clearer operational signals. Training project; not affiliated with Vattenfall.
 
-### 💙 [Bias Hug](https://github.com/annamariadirella-coder/kpop-comfort-pocket)
-**The idea:** a tiny K-pop pick-me-up for a friend on a blue day.
+## What ties the work together
 
-Tap the heart for a favourite idol photo and a little encouragement. Built as an installable web app with optional check-in reminders.
+- Start with the people, the decision and the friction.
+- Make assumptions and data quality visible.
+- Build for a practical next step: a useful message, a calmer workflow or a reporting view people can rely on.
 
-[Watch the demo →](https://annamariadirella-coder.github.io/kpop-comfort-pocket/demo-video.html) · [Open the app →](https://kpop-comfort-pocket.lovable.app)
-
-### 🚆 [Fare Signal](https://github.com/annamariadirella-coder/fare-signal)
-**The problem:** finding a suitable train fare without repeatedly checking the booking site.
-
-I built a watcher that checked for direct trains within my time and budget rules, verified a matching fare and sent a Telegram alert. I bought a ticket, then switched the watcher off. The public project tells that story through a runnable demo with simulated data, including duplicate-alert prevention and a clear stop-after-purchase flow.
-
-[Try the demo →](https://annamariadirella-coder.github.io/fare-signal/)
-
-### 🏗️ [Industrial Insurance Lakehouse](https://github.com/annamariadirella-coder/industrial-insurance-lakehouse-databricks-aws)
-**The problem:** turning scattered insurance records into reliable information for operations and reporting.
-
-A Databricks and AWS portfolio project using synthetic insurance data. It takes claims, policies and payments through Bronze, Silver and Gold layers, with data quality checks, GDPR-aware handling and reporting outputs for claims visibility, payment consistency and fraud-risk indicators.
-
-### ⚡ [Energy Operations Lakehouse](https://github.com/annamariadirella-coder/vattenfall-energy-operations-lakehouse)
-**The problem:** bringing different data sources together to make operational risks and trends easier to see.
-
-A training and portfolio project combining market prices, weather, grid events and asset data in a Databricks lakehouse. It focuses on validated data, business indicators and reporting-ready outputs for energy operations. Inspired by industry use cases; not affiliated with Vattenfall.
-
-## How I approach the work
-
-- **Start with the friction.** Understand the people, decisions and constraints before choosing a tool.
-- **Make the information trustworthy.** Check the data, make assumptions visible and document how things work.
-- **Keep the outcome practical.** A useful alert, a clearer handoff or a reliable reporting view should make someone's day easier.
-
-My interests sit across **Product & Business Operations · Process Improvement · Automation · Data Engineering**.
-
-Tools I use and explore: `Python` · `SQL` · `AWS` · `Databricks` · `GitHub Actions` · `Google Apps Script` · `AI workflows`
+**Tools I use and explore:** Python · SQL · AWS · Databricks · GitHub Actions · Google Apps Script · AI workflows
 
 ---
 
-📍 Berlin · [Let's connect on LinkedIn](https://www.linkedin.com/in/annamariadirella/)
-
-*I enjoy untangling complicated processes. I would still prefer a train ticket that didn't require a side project.*
+*I enjoy untangling complicated processes. I would still prefer a train ticket that didn't need a side project.*
