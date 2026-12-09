@@ -13,11 +13,24 @@ I’ve spent 14+ years helping people, processes and products work better togeth
 
 ## A couple of things I made
 
-| 💙 [Bias Hug](https://github.com/annamariadirella-coder/kpop-comfort-pocket) | 🚆 [Fare Signal](https://github.com/annamariadirella-coder/fare-signal) |
-| --- | --- |
-| [<img src="https://raw.githubusercontent.com/annamariadirella-coder/kpop-comfort-pocket/main/videos/bias-hug-thumbnail.png" alt="Original Bias Hug thumbnail" width="100%">](https://github.com/annamariadirella-coder/kpop-comfort-pocket) | [<img src="https://raw.githubusercontent.com/annamariadirella-coder/fare-signal/main/assets/video-poster.svg" alt="Fare Signal project thumbnail" width="100%">](https://github.com/annamariadirella-coder/fare-signal) |
-| A small pick-me-up for a blue day. Tap for a K-pop photo and a kind message. | A train fare kept climbing, so I made a watcher that sends an alert on Telegram. The public demo uses made-up data. |
-| [Open the app](https://kpop-comfort-pocket.lovable.app) · [Watch the demo](https://annamariadirella-coder.github.io/kpop-comfort-pocket/demo-video.html) | [Try the demo](https://annamariadirella-coder/fare-signal/) · [Watch the story](https://annamariadirella-coder/fare-signal/demo-video.html) |
+<table>
+  <tr>
+    <th width="50%">💙 <a href="https://github.com/annamariadirella-coder/kpop-comfort-pocket">Bias Hug</a></th>
+    <th width="50%">🚆 <a href="https://github.com/annamariadirella-coder/fare-signal">Fare Signal</a></th>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/annamariadirella-coder/kpop-comfort-pocket"><img src="https://raw.githubusercontent.com/annamariadirella-coder/kpop-comfort-pocket/main/videos/bias-hug-thumbnail.png" alt="Original Bias Hug thumbnail" width="100%" height="220"></a></td>
+    <td width="50%"><a href="https://github.com/annamariadirella-coder/fare-signal"><img src="https://raw.githubusercontent.com/annamariadirella-coder/fare-signal/main/assets/video-poster.svg" alt="Original Fare Signal project thumbnail" width="100%" height="220"></a></td>
+  </tr>
+  <tr>
+    <td width="50%">A small pick-me-up for a blue day. Tap for a K-pop photo and a kind message.</td>
+    <td width="50%">A train fare kept climbing, so I made a watcher that sends an alert on Telegram. The public demo uses made-up data.</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://kpop-comfort-pocket.lovable.app">Open the app</a> · <a href="https://annamariadirella-coder.github.io/kpop-comfort-pocket/demo-video.html">Watch the demo</a></td>
+    <td width="50%"><a href="https://annamariadirella-coder.github.io/fare-signal/">Try the demo</a> · <a href="https://annamariadirella-coder.github.io/fare-signal/demo-video.html">Watch the story</a></td>
+  </tr>
+</table>
 
 ## Data projects
 
