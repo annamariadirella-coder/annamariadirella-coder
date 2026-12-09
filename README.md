@@ -2,7 +2,7 @@
   <img src="assets/portfolio-banner.svg" alt="Annamaria Dirella. Product and Operations, Automation, Data. I make complex work easier to navigate." width="100%">
 </p>
 
-<h1 align="center">Hi, I'm Annamaria 👋</h1>
+<h1 align="center">Hi, I'm Anna 👋</h1>
 <p align="center"><strong>Product &amp; Operations · Automation · Data</strong><br>Making busywork feel a little less busy</p>
 
 <p align="center">
