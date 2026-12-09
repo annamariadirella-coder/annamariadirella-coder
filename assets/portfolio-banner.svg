@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">Anna Dirella — practical systems, clearer work</title>
+<desc id="desc">A warm, editorial banner about turning operational friction into useful workflows, tools and clearer decisions.</desc>
+<rect width="1280" height="360" rx="26" fill="#163a34"/>
+<circle cx="1120" cy="50" r="180" fill="#204b42"/>
+<circle cx="1195" cy="315" r="155" fill="#1c463d"/>
+<path d="M0 302C190 245 304 355 494 292s302-20 447 18 215-16 339-72" fill="none" stroke="#326557" stroke-width="2"/>
+<path d="M0 326C190 269 304 379 494 316s302-20 447 18 215-16 339-72" fill="none" stroke="#326557" stroke-width="2"/>
+<text x="74" y="82" fill="#b9d1c1" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="3">ANNA DIRELLA · BERLIN</text>
+<text x="70" y="164" fill="#fff9ed" font-family="Georgia,serif" font-size="56">From operational friction</text>
+<text x="70" y="230" fill="#fff9ed" font-family="Georgia,serif" font-size="56">to <tspan fill="#f3a177" font-style="italic">something useful.</tspan></text>
+<text x="74" y="278" fill="#c6d6cc" font-family="Arial,Helvetica,sans-serif" font-size="20">Product &amp; Operations · Automation · Data</text>
+<g transform="translate(905 92)">
+<rect x="0" y="8" width="270" height="52" rx="13" fill="#f7f2e7"/>
+<circle cx="29" cy="34" r="8" fill="#dc704f"/>
+<path d="M49 28H235M49 40H194" stroke="#9caaa0" stroke-width="5" stroke-linecap="round"/>
+<path d="M24 80H200" stroke="#ef9b74" stroke-width="3" stroke-dasharray="4 9"/>
+<circle cx="24" cy="80" r="7" fill="#f3a177"/>
+<path d="M205 72L220 80L205 88" fill="none" stroke="#f3a177" stroke-width="3"/>
+<rect x="230" y="97" width="245" height="94" rx="16" fill="#fff9ed"/>
+<rect x="248" y="115" width="33" height="33" rx="10" fill="#517da2"/>
+<path d="M257 131L264 137L274 123" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="294" y="129" fill="#28473e" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">A clearer next step</text>
+<text x="294" y="151" fill="#6a7e73" font-family="Arial,Helvetica,sans-serif" font-size="12">less chasing · better signals</text>
+<path d="M220 80C275 80 265 97 281 110" fill="none" stroke="#f3a177" stroke-width="3" stroke-dasharray="5 8"/>
+</g>
+</svg>
