@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">Original Bias Hug project thumbnail</title>
+<desc id="desc">The original Bias Hug video thumbnail, framed to the same landscape size as the Fare Signal preview.</desc>
+<defs><clipPath id="frame"><rect width="1280" height="720" rx="24"/></clipPath></defs>
+<rect width="1280" height="720" fill="#eaf4ff"/>
+<image href="https://raw.githubusercontent.com/annamariadirella-coder/kpop-comfort-pocket/main/videos/bias-hug-thumbnail.png" xlink:href="https://raw.githubusercontent.com/annamariadirella-coder/kpop-comfort-pocket/main/videos/bias-hug-thumbnail.png" width="1280" height="720" preserveAspectRatio="xMidYMid slice" clip-path="url(#frame)"/>
+</svg>
