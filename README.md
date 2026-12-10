@@ -19,7 +19,7 @@ I’ve spent 14+ years helping people, processes and products work better togeth
     <th width="50%">🚆 <a href="https://github.com/annamariadirella-coder/fare-signal">Fare Signal</a></th>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/annamariadirella-coder/kpop-comfort-pocket"><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/main/assets/bias-hug-thumbnail-clean.png" alt="Original Bias Hug thumbnail" width="100%" height="220"></a></td>
+    <td width="50%"><a href="https://github.com/annamariadirella-coder/kpop-comfort-pocket"><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/main/assets/bias-hug-thumbnail-clean.png" alt="Original Bias Hug thumbnail" width="100%" height="220" style="border-radius:12px"></a></td>
     <td width="50%"><a href="https://github.com/annamariadirella-coder/fare-signal"><img src="https://raw.githubusercontent.com/annamariadirella-coder/fare-signal/main/assets/video-poster.svg" alt="Original Fare Signal project thumbnail" width="100%" height="220"></a></td>
   </tr>
   <tr>
