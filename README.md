@@ -28,7 +28,7 @@
     <td width="33%" valign="top">
       <img src="https://raw.githubusercontent.com/annamariadirella-coder/fare-signal/main/assets/video-poster.png" alt="Fare Signal project thumbnail" width="100%">
       <h3><a href="https://github.com/annamariadirella-coder/fare-signal">FARE SIGNAL ↗</a></h3>
-      <p>A train-fare watcher that turns price changes into Telegram alerts, so useful information reaches you at the right moment. The public demo uses sample data.</p>
+      <p>A train-fare watcher that turns price changes into Telegram alerts, so useful information reaches you at the right moment.</p>
       <a href="https://annamariadirella-coder.github.io/fare-signal/">TRY THE DEMO →</a>
     </td>
     <td width="33%" valign="top">
