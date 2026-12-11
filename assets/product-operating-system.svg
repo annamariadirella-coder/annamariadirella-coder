@@ -13,39 +13,39 @@
 <g class="card" font-family="monospace">
   <rect class="card-bg" x="25" y="70" width="465" height="155"/>
   <text class="label" x="48" y="103" font-family="monospace" font-size="13" letter-spacing="2">01 / PHOTOGRAPHY</text>
-  <text class="title" x="48" y="144" font-family="monospace" font-size="29" font-weight="bold">FRAMES</text>
+  <text class="title" x="103" y="144" font-family="monospace" font-size="29" font-weight="bold">FRAMES</text>
   <text class="copy" x="48" y="177" font-size="17">I notice the small details that change</text>
   <text class="copy" x="48" y="201" font-size="17">how an experience feels.</text>
   <text class="detail" x="48" y="218" font-size="12">Photography trains my eye to see what others might miss.</text>
-  <path d="M410 136h36v28h-36zM418 130h12l5 6h-17z" fill="none" stroke="#d7ff00" stroke-width="3"/>
-  <circle cx="428" cy="150" r="7" fill="none" stroke="#d7ff00" stroke-width="3"/>
+  <path d="M65 136h36v28h-36zM73 130h12l5 6h-17z" fill="none" stroke="#d7ff00" stroke-width="3"/>
+  <circle cx="83" cy="150" r="7" fill="none" stroke="#d7ff00" stroke-width="3"/>
 </g>
 <g class="card" font-family="monospace">
   <rect class="card-bg" x="510" y="70" width="465" height="155"/>
   <text class="label" x="533" y="103" font-family="monospace" font-size="13" letter-spacing="2">02 / DRUMS</text>
-  <text class="title" x="533" y="144" font-family="monospace" font-size="29" font-weight="bold">BEATS</text>
+  <text class="title" x="640" y="144" font-family="monospace" font-size="29" font-weight="bold">BEATS</text>
   <text class="copy" x="533" y="177" font-size="17">I listen for team rhythm and make</text>
   <text class="copy" x="533" y="201" font-size="17">handoffs land in time.</text>
   <text class="detail" x="533" y="218" font-size="12">Drumming helps me hear when a team is in sync.</text>
-  <path d="M892 156h10v-24h8v39h8v-28h8v19h8v-34h8v43h10" fill="none" stroke="#d7ff00" stroke-width="4"/>
+  <path d="M542 156h10v-24h8v39h8v-28h8v19h8v-34h8v43h10" fill="none" stroke="#d7ff00" stroke-width="4"/>
 </g>
 <g class="card" font-family="monospace">
   <rect class="card-bg" x="25" y="240" width="465" height="155"/>
   <text class="label" x="48" y="273" font-family="monospace" font-size="13" letter-spacing="2">03 / MOTORBIKE</text>
-  <text class="title" x="48" y="314" font-family="monospace" font-size="29" font-weight="bold">ROUTES</text>
+  <text class="title" x="145" y="314" font-family="monospace" font-size="29" font-weight="bold">ROUTES</text>
   <text class="copy" x="48" y="347" font-size="17">I stay calm, read changing conditions</text>
   <text class="copy" x="48" y="371" font-size="17">and find a way forward.</text>
   <text class="detail" x="48" y="388" font-size="12">Riding teaches me to adapt without losing focus.</text>
-  <path d="M403 335c22-37 40-38 62-8" fill="none" stroke="#d7ff00" stroke-width="3" stroke-dasharray="6 6"/>
-  <circle cx="403" cy="335" r="5" fill="#f2f1e9"/><circle cx="465" cy="327" r="6" fill="#d7ff00"/>
+  <path d="M63 335c22-37 40-38 62-8" fill="none" stroke="#d7ff00" stroke-width="3" stroke-dasharray="6 6"/>
+  <circle cx="63" cy="335" r="5" fill="#f2f1e9"/><circle cx="125" cy="327" r="6" fill="#d7ff00"/>
 </g>
 <g class="card" font-family="monospace">
   <rect class="card-bg" x="510" y="240" width="465" height="155"/>
   <text class="label" x="533" y="273" font-family="monospace" font-size="13" letter-spacing="2">04 / WWOOFING</text>
-  <text class="title" x="533" y="314" font-family="monospace" font-size="29" font-weight="bold">FIELD NOTES</text>
+  <text class="title" x="640" y="314" font-family="monospace" font-size="29" font-weight="bold">FIELD NOTES</text>
   <text class="copy" x="533" y="347" font-size="17">I learn a new context, pitch in and</text>
   <text class="copy" x="533" y="371" font-size="17">adapt with the people doing the work.</text>
   <text class="detail" x="533" y="388" font-size="12">WWOOFing reminds me to listen first, then help.</text>
-  <path d="M911 340c-1-25 4-43 19-59m-19 34c-15-1-23-8-22-20 14-1 22 6 22 20m1-12c4-13 12-20 24-19 0 12-9 19-24 19" fill="none" stroke="#d7ff00" stroke-width="3"/>
+  <path d="M576 340c-1-25 4-43 19-59m-19 34c-15-1-23-8-22-20 14-1 22 6 22 20m1-12c4-13 12-20 24-19 0 12-9 19-24 19" fill="none" stroke="#d7ff00" stroke-width="3"/>
 </g>
 </svg>
