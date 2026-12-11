@@ -2,10 +2,9 @@
   <tr>
     <td width="210" align="center" valign="middle">
       <img src="assets/player-avatar.png" width="185" alt="Annamaria as a pixel-art video-game player portrait">
-      <br><sub>PLAYER ONE · BERLIN</sub>
     </td>
     <td valign="middle">
-      <img src="assets/player-one.svg" alt="Anna / Player One — Product Operations · Music · Video Games · Berlin" width="100%">
+      <img src="assets/player-one.svg" alt="Anna — Product Operations Leader across digital products (ex Kabam, ex iMusician)" width="100%">
       <p><strong>I make work clearer for people and teams.</strong><br>
       Product Operations leader with 14+ years across music and video games, turning messy workflows into useful systems, better handoffs and experiences people can rely on.</p>
       <p><a href="https://www.linkedin.com/in/annamariadirella/">LINKEDIN ↗</a></p>
