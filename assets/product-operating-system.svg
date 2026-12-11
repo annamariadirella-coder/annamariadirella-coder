@@ -7,7 +7,10 @@
 <!-- Photography -->
 <g font-family="monospace">
   <rect x="25" y="70" width="465" height="155" fill="#161616" stroke="#5b5b54" stroke-width="2"/>
-  <text x="48" y="103" fill="#b7b6af" font-size="13" letter-spacing="2">01 / PHOTOGRAPHY</text>
+  <text x="48" y="103" fill="#b7b6af" font-size="13" letter-spacing="2">01 /</text>
+  <a href="https://www.andirella.com/" target="_blank">
+    <text x="89" y="103" fill="#b7b6af" font-size="13" letter-spacing="2" text-decoration="underline">PHOTOGRAPHY</text>
+  </a>
   <path d="M50 132h29v21H50zM56 127h9l4 5H53z" fill="none" stroke="#d7ff00" stroke-width="2.5"/>
   <circle cx="64.5" cy="142.5" r="5" fill="none" stroke="#d7ff00" stroke-width="2.5"/>
   <text x="112" y="145" fill="#f2f1e9" font-size="27" font-weight="bold">FRAMES</text>
