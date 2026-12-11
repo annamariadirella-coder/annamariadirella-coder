@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hi, I'm Annamaria 👋</h1>
-<p align="center"><strong>Product &amp; Operations · Automation · Data</strong><br>Making busywork feel a little less busy</p>
+<p align="center"><strong>Product Operations · Automation · Data</strong><br>Making busywork feel a little less busy</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/annamariadirella/">Say hello on LinkedIn</a>
