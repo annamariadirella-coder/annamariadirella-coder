@@ -14,7 +14,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/349969cc05bb64c55437b0191f4fd4fc67ebef05/assets/product-operating-system.svg" alt="I'm a photographer, drummer, motorbiker and woofer. Each shapes the way I work." width="100%"></p>
 
-<p><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/c4216ffc3e7f81e24b44ca362732166dfc0fe5b2/assets/things-ive-built.svg" alt="Things I've Built - without the spaghetti code, with spaghetti icon" width="100%"></p>
+<p><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/a0409b7461514a25da19b6e787bccca3e30168f5/assets/things-ive-built.svg" alt="Things I've Built - without the spaghetti code 🍝" width="100%"></p>
 
 <table>
   <tr>
