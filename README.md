@@ -8,12 +8,12 @@
       <img src="assets/player-one.svg" alt="Anna / Player One — Product Operations · Music · Video Games · Berlin" width="100%">
       <p><strong>I make work clearer for people and teams.</strong><br>
       Product Operations leader with 14+ years across music and video games, turning messy workflows into useful systems, better handoffs and experiences people can rely on.</p>
-      <p><a href="https://www.linkedin.com/in/annamariadirella/">LINKEDIN ↗</a> &nbsp;·&nbsp; <a href="https://www.andirella.com/">PHOTOGRAPHY ↗</a></p>
+      <p><a href="https://www.linkedin.com/in/annamariadirella/">LINKEDIN ↗</a></p>
     </td>
   </tr>
 </table>
 
-<p align="center"><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/b4bd071be6ef00e63748829d77aa4fcd83bc7452/assets/product-operating-system.svg" alt="Photography helps me spot the details that shape an experience. Drumming helps me listen for team rhythm and coordinate handoffs. Motorcycling helps me stay calm and adapt as conditions change. WWOOFing helps me learn a new context and contribute hands-on." width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/b4bd071be6ef00e63748829d77aa4fcd83bc7452/assets/product-operating-system.svg" alt="Photography helps me spot the details that shape an experience. Drumming helps me listen for team rhythm and coordinate handoffs. Motorcycling helps me stay calm and adapt as conditions change. WWOOFing helps me learn a new context and contribute hands-on." width="100%"><br><a href="https://www.andirella.com/">PHOTOGRAPHY · VISIT MY WEBSITE ↗</a></p>
 
 ## GREATEST HITS
 
