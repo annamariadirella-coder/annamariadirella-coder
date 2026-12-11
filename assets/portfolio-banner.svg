@@ -1,29 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
-<title id="title">Annamaria Dirella. Product and Operations, Automation, Data.</title>
-<desc id="desc">An editorial portfolio banner inspired by An Dirella photography: black, off-white, grayscale and vivid lime. It introduces Annamaria's work in Product and Operations, automation and data.</desc>
-<rect width="1280" height="360" rx="20" fill="#101010"/>
-<path d="M0 0H1280V360H0Z" fill="#101010"/>
-<path d="M788 0H1280V360H788Z" fill="#171717"/>
-<path d="M788 0H1280" stroke="#d7ff00" stroke-width="8"/>
-<text x="74" y="58" fill="#f2f1e9" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="3">ANNAMARIA DIRELLA</text>
-<text x="74" y="83" fill="#9e9e98" font-family="Arial,Helvetica,sans-serif" font-size="12" letter-spacing="2">PRODUCT THINKING, MADE PRACTICAL</text>
-<text x="68" y="166" fill="#f2f1e9" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="800" letter-spacing="-2">Product &amp; Operations</text>
-<rect x="68" y="188" width="515" height="65" rx="4" fill="#d7ff00"/>
-<text x="86" y="232" fill="#101010" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="800" letter-spacing=".5">AUTOMATION  ·  DATA</text>
-<text x="74" y="306" fill="#c6c6bf" font-family="Arial,Helvetica,sans-serif" font-size="20">I make complex work easier to navigate.</text>
-<g transform="translate(832 50)">
-  <text x="0" y="10" fill="#a5a59d" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="2">FROM THE EVERYDAY</text>
-  <rect x="0" y="31" width="150" height="74" rx="4" fill="#f1f0e9"/>
-  <path d="M18 53H128M18 70H108M18 87H119" stroke="#777873" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="134" cy="53" r="6" fill="#111"/>
-  <rect x="24" y="133" width="150" height="74" rx="4" fill="#c7c7c0"/>
-  <path d="M42 155H154M42 172H134M42 189H148" stroke="#555650" stroke-width="5" stroke-linecap="round"/>
-  <path d="M163 105V132" stroke="#d7ff00" stroke-width="4"/>
-  <path d="M157 125L163 133L169 125" fill="none" stroke="#d7ff00" stroke-width="4" stroke-linecap="square"/>
-  <rect x="210" y="109" width="174" height="98" rx="4" fill="#d7ff00"/>
-  <text x="230" y="144" fill="#101010" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">A CLEARER</text>
-  <text x="230" y="172" fill="#101010" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="800">next step.</text>
-  <path d="M184 171H207" stroke="#d7ff00" stroke-width="4"/>
-  <text x="0" y="249" fill="#a5a59d" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="1.2">PEOPLE · WORKFLOWS · USEFUL TOOLS</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+<title id="title">Annamaria Dirella — Product Operations</title>
+<desc id="desc">Product Operations, strategy, automation and data. Turning complexity into a clear path forward.</desc>
+<rect width="1280" height="420" fill="#0b0b0b"/>
+<path d="M0 0H1280V420H0Z" fill="#0b0b0b"/>
+<path d="M860 0H1280V420H860Z" fill="#151515"/>
+<path d="M0 20H1280" stroke="#d7ff00" stroke-width="8"/>
+<text x="68" y="75" fill="#f2f1e9" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="3">ANNA DIRELLA  /  BERLIN</text>
+<text x="68" y="183" fill="#f2f1e9" font-family="Arial,Helvetica,sans-serif" font-size="68" font-weight="800" letter-spacing="-2">PRODUCT</text>
+<rect x="60" y="207" width="612" height="76" rx="3" fill="#d7ff00"/>
+<text x="76" y="263" fill="#0b0b0b" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="800" letter-spacing="-1">OPERATIONS</text>
+<text x="70" y="333" fill="#f2f1e9" font-family="Arial,Helvetica,sans-serif" font-size="24">I turn complexity into a clear path forward.</text>
+<text x="70" y="378" fill="#d7ff00" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" letter-spacing="2">PRODUCT SYSTEMS  ·  TEAM ENABLEMENT  ·  AUTOMATION</text>
+<text x="906" y="68" fill="#a5a59d" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2">BUILT ACROSS</text>
+<rect x="906" y="93" width="304" height="70" fill="#202020" stroke="#555550" stroke-width="2"/>
+<text x="931" y="137" fill="#f2f1e9" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700">MUSIC</text>
+<rect x="906" y="178" width="304" height="70" fill="#202020" stroke="#555550" stroke-width="2"/>
+<text x="931" y="222" fill="#f2f1e9" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700">VIDEO GAMES</text>
+<path d="M1058 257V294" stroke="#d7ff00" stroke-width="4"/>
+<path d="M1049 286L1058 296L1067 286" fill="none" stroke="#d7ff00" stroke-width="4"/>
+<rect x="906" y="306" width="304" height="62" fill="#d7ff00"/>
+<text x="931" y="345" fill="#0b0b0b" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="800" letter-spacing="1">PEOPLE · PROCESS · PRODUCT</text>
 </svg>
