@@ -1,16 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="t d">
 <title id="t">Player modes: the way my hobbies shape how I work</title>
-<desc id="d">Hover over Photography, Drums, Motorbike, or WWOOFing to see how each hobby shapes the way I work.</desc>
+<desc id="d">Photography, Drums, Motorbike and WWOOFing each shape the way I work.</desc>
 <style>
-  .card-bg { fill:#161616; stroke:#5b5b54; stroke-width:2; transition:fill .22s ease,stroke .22s ease,filter .22s ease; }
-  .label,.title,.copy { transition:fill .22s ease; }
+  .card-bg { fill:#161616; stroke:#5b5b54; stroke-width:2; }
+  .label,.title,.copy { }
   .label,.title { fill:#f2f1e9; }
   .copy { fill:#b7b6af; }
-  .detail { fill:#0b0b0b; opacity:0; transition:opacity .22s ease; }
-  .card:hover .card-bg { fill:#d7ff00; stroke:#d7ff00; filter:drop-shadow(0 0 12px #d7ff0080); }
-  .card:hover .label,.card:hover .title,.card:hover .copy { fill:#0b0b0b; }
-  .card:hover .detail { opacity:1; }
-  @media (prefers-reduced-motion: reduce) { *,*::before,*::after { transition:none !important; } }
+  .detail { fill:#b7b6af; opacity:1; }
 </style>
 <rect width="1000" height="430" fill="#0b0b0b"/>
 <text x="25" y="45" fill="#f2f1e9" font-family="monospace" font-size="34" font-style="italic">PLAYER MODES</text>
