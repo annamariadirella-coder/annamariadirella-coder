@@ -12,7 +12,7 @@
   </tr>
 </table>
 
-<p align="center"><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/b9458a804bdd7d64408a46ef4ba4e46b58643080/assets/product-operating-system.svg" alt="I'm a photographer, drummer, motorbiker and woofer. Each shapes the way I work." width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/c4f04b930371fce4183ecf331d4a768e7057c682/assets/product-operating-system.svg" alt="I'm a photographer, drummer, motorbiker and woofer. Each shapes the way I work." width="100%"></p>
 
 ## GREATEST HITS
 
