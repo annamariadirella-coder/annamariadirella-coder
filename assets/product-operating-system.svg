@@ -3,7 +3,6 @@
 <desc id="d">Photography, Drums, Motorbike and WWOOFing each shape the way I work.</desc>
 <style>
   .card-bg { fill:#161616; stroke:#5b5b54; stroke-width:2; }
-  .label,.title,.copy { }
   .label,.title { fill:#f2f1e9; }
   .copy { fill:#b7b6af; }
   .detail { fill:#b7b6af; opacity:1; }
