@@ -1,10 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="58" viewBox="0 0 1000 58" role="img" aria-label="Things I've Built - without the spaghetti code, with spaghetti icon">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="58" viewBox="0 0 1000 58" role="img" aria-label="Things I've Built - without the spaghetti code 🍝">
 <rect width="1000" height="58" fill="#0b0b0b"/>
 <text x="25" y="40" fill="#f2f1e9" font-family="monospace" font-size="34" font-weight="700">THINGS I'VE BUILT</text>
 <text x="390" y="38" fill="#d7ff00" font-family="monospace" font-size="14">- without the spaghetti code</text>
-<g fill="none" stroke="#d7ff00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M657 49V31m-8 0v8m5-8v8m6-8v8m5-8v8"/>
-  <path d="M649 29c-4-4 3-6 0-10m6 10c-4-5 4-6 0-11m7 11c-4-4 3-7 0-11m6 11c-4-4 3-6 0-10"/>
-  <path d="M649 39c2 2 4 2 6 0m7 0c2 2 4 2 6 0"/>
-</g>
+<text x="650" y="41" font-family="sans-serif" font-size="22">🍝</text>
 </svg>
