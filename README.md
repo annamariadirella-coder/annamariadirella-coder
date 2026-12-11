@@ -20,13 +20,13 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src="assets/cover-bias-hug.svg" alt="Bias Hug project artwork: a heart in a lime green outline" width="100%">
+      <img src="assets/bias-hug-thumbnail-clean.png" alt="Bias Hug project thumbnail" width="100%">
       <h3><a href="https://github.com/annamariadirella-coder/kpop-comfort-pocket">BIAS HUG ↗</a></h3>
       <p>A small, thoughtful K-pop pick-me-up: one photo and a kind message for a blue day. A tiny product built around empathy and the moment someone needs it.</p>
       <a href="https://kpop-comfort-pocket.lovable.app">OPEN THE APP →</a>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/cover-fare-signal.svg" alt="Fare Signal project artwork: a train route and signal" width="100%">
+      <img src="https://raw.githubusercontent.com/annamariadirella-coder/fare-signal/main/assets/video-poster.png" alt="Fare Signal project thumbnail" width="100%">
       <h3><a href="https://github.com/annamariadirella-coder/fare-signal">FARE SIGNAL ↗</a></h3>
       <p>A train-fare watcher that turns price changes into Telegram alerts, so useful information reaches you at the right moment. The public demo uses sample data.</p>
       <a href="https://annamariadirella-coder.github.io/fare-signal/">TRY THE DEMO →</a>
