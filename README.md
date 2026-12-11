@@ -6,7 +6,7 @@
     <td valign="middle">
       <img src="assets/player-one.svg" alt="Anna — Product Operations Leader across digital products (ex Kabam, ex iMusician)" width="100%">
       <p><strong>I make work clearer for people and teams.</strong><br>
-      Product Operations leader with 14+ years across music and video games, turning messy workflows into useful systems, better handoffs and experiences people can rely on.</p>
+      Product Operations leader with 14+ years, turning messy workflows into useful systems, better handoffs and experiences people can rely on.</p>
       <p><a href="https://www.linkedin.com/in/annamariadirella/">LINKEDIN ↗</a></p>
     </td>
   </tr>
