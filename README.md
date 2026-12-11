@@ -1,8 +1,8 @@
 <table>
   <tr>
     <td width="210" align="center" valign="middle">
-      <img src="https://avatars.githubusercontent.com/u/253892810?v=4" width="185" alt="Annamaria Dirella">
-      <br><sub>ANNA · BERLIN</sub>
+      <img src="assets/player-avatar.png" width="185" alt="Annamaria as a pixel-art video-game player portrait">
+      <br><sub>PLAYER ONE · BERLIN</sub>
     </td>
     <td valign="middle">
       <img src="assets/player-one.svg" alt="Anna / Player One — Product Operations · Music · Video Games · Berlin" width="100%">
