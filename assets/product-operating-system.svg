@@ -1,42 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="title desc">
-<title id="title">My operating system</title>
-<desc id="desc">Four personal modes that shape Annamaria's working style: photography and attention to detail, drumming and team cadence, motorcycling and adaptability, WWOOFing and learning by doing.</desc>
-<rect width="1000" height="650" fill="#0b0b0b"/>
-<text x="46" y="62" fill="#f2f1e9" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="800" letter-spacing="2">MY OPERATING SYSTEM</text>
-<text x="46" y="98" fill="#a5a59d" font-family="Arial,Helvetica,sans-serif" font-size="18">Life outside work shapes how I notice, listen, adapt and get things moving.</text>
-<path d="M46 122H954" stroke="#d7ff00" stroke-width="4"/>
-<g font-family="Arial,Helvetica,sans-serif">
-  <rect x="46" y="150" width="438" height="205" fill="#151515" stroke="#555550" stroke-width="2"/>
-  <rect x="46" y="150" width="8" height="205" fill="#d7ff00"/>
-  <text x="80" y="190" fill="#d7ff00" font-size="15" font-weight="700" letter-spacing="2">MODE 01  /  PHOTOGRAPHY</text>
-  <text x="80" y="232" fill="#f2f1e9" font-size="27" font-weight="800">FRAMES</text>
-  <path d="M80 267h66v40H80zM92 256h22l8 11H92z" fill="none" stroke="#f2f1e9" stroke-width="3"/>
-  <circle cx="113" cy="287" r="10" fill="none" stroke="#d7ff00" stroke-width="3"/>
-  <text x="170" y="277" fill="#f2f1e9" font-size="19" font-weight="700">Notice the details.</text>
-  <text x="170" y="307" fill="#a5a59d" font-size="17">Improve the whole experience.</text>
-  <rect x="516" y="150" width="438" height="205" fill="#151515" stroke="#555550" stroke-width="2"/>
-  <rect x="516" y="150" width="8" height="205" fill="#d7ff00"/>
-  <text x="550" y="190" fill="#d7ff00" font-size="15" font-weight="700" letter-spacing="2">MODE 02  /  DRUMS</text>
-  <text x="550" y="232" fill="#f2f1e9" font-size="27" font-weight="800">BEATS</text>
-  <path d="M554 267l64 43M618 267l-64 43" stroke="#f2f1e9" stroke-width="5" stroke-linecap="round"/>
-  <path d="M640 293h15v-25h10v45h10v-30h10v18h10v-34h10v42h15" fill="none" stroke="#d7ff00" stroke-width="3"/>
-  <text x="750" y="277" fill="#f2f1e9" font-size="19" font-weight="700">Set a team cadence.</text>
-  <text x="750" y="307" fill="#a5a59d" font-size="17">Keep handoffs in rhythm.</text>
-  <rect x="46" y="385" width="438" height="205" fill="#151515" stroke="#555550" stroke-width="2"/>
-  <rect x="46" y="385" width="8" height="205" fill="#d7ff00"/>
-  <text x="80" y="425" fill="#d7ff00" font-size="15" font-weight="700" letter-spacing="2">MODE 03  /  MOTORBIKE</text>
-  <text x="80" y="467" fill="#f2f1e9" font-size="27" font-weight="800">ROUTES</text>
-  <path d="M82 535c28-42 56-46 78-15 17 24 33 23 51-5" fill="none" stroke="#d7ff00" stroke-width="4" stroke-dasharray="8 8"/>
-  <circle cx="82" cy="535" r="7" fill="#f2f1e9"/><circle cx="211" cy="515" r="8" fill="#d7ff00"/>
-  <text x="245" y="512" fill="#f2f1e9" font-size="19" font-weight="700">Plan, read the road, adapt.</text>
-  <text x="245" y="542" fill="#a5a59d" font-size="17">Stay steady through change.</text>
-  <rect x="516" y="385" width="438" height="205" fill="#151515" stroke="#555550" stroke-width="2"/>
-  <rect x="516" y="385" width="8" height="205" fill="#d7ff00"/>
-  <text x="550" y="425" fill="#d7ff00" font-size="15" font-weight="700" letter-spacing="2">MODE 04  /  WWOOFING</text>
-  <text x="550" y="467" fill="#f2f1e9" font-size="27" font-weight="800">FIELD NOTES</text>
-  <path d="M570 552c-2-26 3-50 17-70M587 523c-18-1-26-10-25-24 16-1 25 7 25 24ZM588 507c3-17 12-25 27-25 1 15-9 24-27 25ZM589 543c-19-1-28 7-30 22 18 2 28-5 30-22Z" fill="none" stroke="#d7ff00" stroke-width="3"/>
-  <text x="650" y="512" fill="#f2f1e9" font-size="19" font-weight="700">Learn the context.</text>
-  <text x="650" y="542" fill="#a5a59d" font-size="17">Pitch in. Make change stick.</text>
-</g>
-<text x="46" y="628" fill="#d7ff00" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="2">CURIOSITY  ·  COLLABORATION  ·  ADAPTABILITY  ·  FOLLOW-THROUGH</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="t d"><title id="t">Player modes: the way my hobbies shape how I work</title><desc id="d">Photography trains my eye for details and user experience. Drumming teaches me to listen for team rhythm and keep handoffs in time. Motorcycling builds calm navigation through uncertainty. WWOOFing teaches me to learn a new context, contribute hands-on, and adapt.</desc><rect width="1000" height="430" fill="#0b0b0b"/><text x="25" y="45" fill="#f2f1e9" font-family="Georgia,serif" font-size="34" font-style="italic">PLAYER MODES</text><text x="975" y="44" text-anchor="end" fill="#b7b6af" font-family="monospace" font-size="14" letter-spacing="2">PASSIONS → PRACTICE</text>
+<g font-family="Arial,sans-serif">
+<rect x="25" y="70" width="465" height="155" fill="#d7ff00"/><rect x="510" y="70" width="465" height="155" fill="#161616" stroke="#5b5b54" stroke-width="2"/><rect x="25" y="240" width="465" height="155" fill="#161616" stroke="#5b5b54" stroke-width="2"/><rect x="510" y="240" width="465" height="155" fill="#161616" stroke="#5b5b54" stroke-width="2"/>
+<text x="48" y="103" fill="#0b0b0b" font-family="monospace" font-size="13" letter-spacing="2">01 / PHOTOGRAPHY</text><text x="48" y="144" fill="#0b0b0b" font-family="Georgia,serif" font-size="29" font-weight="bold">FRAMES</text><text x="48" y="177" fill="#0b0b0b" font-size="17">I notice the small details that change</text><text x="48" y="201" fill="#0b0b0b" font-size="17">how an experience feels.</text><path d="M421 113h35v27h-35zM428 106h11l5 7h-16z" fill="none" stroke="#0b0b0b" stroke-width="3"/><circle cx="439" cy="126" r="7" fill="none" stroke="#0b0b0b" stroke-width="3"/>
+<text x="533" y="273" fill="#d7ff00" font-family="monospace" font-size="13" letter-spacing="2">02 / DRUMS</text><text x="533" y="314" fill="#f2f1e9" font-family="Georgia,serif" font-size="29" font-weight="bold">BEATS</text><text x="533" y="347" fill="#b7b6af" font-size="17">I listen for team rhythm and make</text><text x="533" y="371" fill="#b7b6af" font-size="17">handoffs land in time.</text><path d="M897 333h12v-28h8v45h8v-24h8v18h9" fill="none" stroke="#d7ff00" stroke-width="4"/>
+<text x="48" y="273" fill="#d7ff00" font-family="monospace" font-size="13" letter-spacing="2">03 / MOTORBIKE</text><text x="48" y="314" fill="#f2f1e9" font-family="Georgia,serif" font-size="29" font-weight="bold">ROUTES</text><text x="48" y="347" fill="#b7b6af" font-size="17">I stay calm, read changing conditions</text><text x="48" y="371" fill="#b7b6af" font-size="17">and find a way forward.</text><path d="M410 351c18-35 33-37 47-8" fill="none" stroke="#d7ff00" stroke-width="3" stroke-dasharray="6 6"/><circle cx="410" cy="351" r="5" fill="#f2f1e9"/><circle cx="457" cy="343" r="6" fill="#d7ff00"/>
+<text x="533" y="103" fill="#d7ff00" font-family="monospace" font-size="13" letter-spacing="2">04 / WWOOFING</text><text x="533" y="144" fill="#f2f1e9" font-family="Georgia,serif" font-size="29" font-weight="bold">FIELD NOTES</text><text x="533" y="177" fill="#b7b6af" font-size="17">I learn a new context, pitch in and</text><text x="533" y="201" fill="#b7b6af" font-size="17">adapt with the people doing the work.</text><path d="M909 209c-1-26 5-44 20-60m-20 35c-15-1-23-8-22-20 14-1 22 6 22 20m1-12c4-13 12-20 24-19 0 12-9 19-24 19" fill="none" stroke="#d7ff00" stroke-width="3"/>
+</g></svg>
