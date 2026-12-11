@@ -1,1 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="t d"><title id="t">Player modes: the way my hobbies shape how I work</title><desc id="d">Photography trains my eye for details and user experience. Drumming teaches me to listen for team rhythm and keep handoffs in time. Motorcycling builds calm navigation through uncertainty. WWOOFing teaches me to learn a new context, contribute hands-on, and adapt.</desc><rect width="1000" height="430" fill="#0b0b0b"/><text x="25" y="45" fill="#f2f1e9" font-family="Georgia,serif" font-size="34" font-style="italic">PLAYER MODES</text><text x="975" y="44" text-anchor="end" fill="#b7b6af" font-family="monospace" font-size="14" letter-spacing="2">PASSIONS → PRACTICE</text><g font-family="Arial,sans-serif"><rect x="25" y="70" width="465" height="155" fill="#d7ff00" stroke="#d7ff00" stroke-width="2"/><text x="48" y="103" fill="#0b0b0b" font-family="monospace" font-size="13" letter-spacing="2">01 / PHOTOGRAPHY</text><text x="48" y="144" fill="#0b0b0b" font-family="Georgia,serif" font-size="29" font-weight="bold">FRAMES</text><text x="48" y="177" fill="#0b0b0b" font-size="17">I notice the small details that change</text><text x="48" y="201" fill="#0b0b0b" font-size="17">how an experience feels.</text><path d="M410 136h36v28h-36zM418 130h12l5 6h-17z" fill="none" stroke="#0b0b0b" stroke-width="3"/><circle cx="428" cy="150" r="7" fill="none" stroke="#0b0b0b" stroke-width="3"/></g><g font-family="Arial,sans-serif"><rect x="510" y="70" width="465" height="155" fill="#161616" stroke="#5b5b54" stroke-width="2"/><text x="533" y="103" fill="#f2f1e9" font-family="monospace" font-size="13" letter-spacing="2">02 / DRUMS</text><text x="533" y="144" fill="#f2f1e9" font-family="Georgia,serif" font-size="29" font-weight="bold">BEATS</text><text x="533" y="177" fill="#b7b6af" font-size="17">I listen for team rhythm and make</text><text x="533" y="201" fill="#b7b6af" font-size="17">handoffs land in time.</text><path d="M892 156h10v-24h8v39h8v-28h8v19h8v-34h8v43h10" fill="none" stroke="#d7ff00" stroke-width="4"/></g><g font-family="Arial,sans-serif"><rect x="25" y="240" width="465" height="155" fill="#161616" stroke="#5b5b54" stroke-width="2"/><text x="48" y="273" fill="#f2f1e9" font-family="monospace" font-size="13" letter-spacing="2">03 / MOTORBIKE</text><text x="48" y="314" fill="#f2f1e9" font-family="Georgia,serif" font-size="29" font-weight="bold">ROUTES</text><text x="48" y="347" fill="#b7b6af" font-size="17">I stay calm, read changing conditions</text><text x="48" y="371" fill="#b7b6af" font-size="17">and find a way forward.</text><path d="M403 335c22-37 40-38 62-8" fill="none" stroke="#d7ff00" stroke-width="3" stroke-dasharray="6 6"/><circle cx="403" cy="335" r="5" fill="#f2f1e9"/><circle cx="465" cy="327" r="6" fill="#d7ff00"/></g><g font-family="Arial,sans-serif"><rect x="510" y="240" width="465" height="155" fill="#161616" stroke="#5b5b54" stroke-width="2"/><text x="533" y="273" fill="#f2f1e9" font-family="monospace" font-size="13" letter-spacing="2">04 / WWOOFING</text><text x="533" y="314" fill="#f2f1e9" font-family="Georgia,serif" font-size="29" font-weight="bold">FIELD NOTES</text><text x="533" y="347" fill="#b7b6af" font-size="17">I learn a new context, pitch in and</text><text x="533" y="371" fill="#b7b6af" font-size="17">adapt with the people doing the work.</text><path d="M911 340c-1-25 4-43 19-59m-19 34c-15-1-23-8-22-20 14-1 22 6 22 20m1-12c4-13 12-20 24-19 0 12-9 19-24 19" fill="none" stroke="#d7ff00" stroke-width="3"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="t d">
+<title id="t">Player modes: the way my hobbies shape how I work</title>
+<desc id="d">Hover over Photography, Drums, Motorbike, or WWOOFing to see how each hobby shapes the way I work.</desc>
+<style>
+  .card-bg { fill:#161616; stroke:#5b5b54; stroke-width:2; transition:fill .22s ease,stroke .22s ease,filter .22s ease; }
+  .label,.title,.copy { transition:fill .22s ease; }
+  .label,.title { fill:#f2f1e9; }
+  .copy { fill:#b7b6af; }
+  .detail { fill:#0b0b0b; opacity:0; transition:opacity .22s ease; }
+  .card:hover .card-bg { fill:#d7ff00; stroke:#d7ff00; filter:drop-shadow(0 0 12px #d7ff0080); }
+  .card:hover .label,.card:hover .title,.card:hover .copy { fill:#0b0b0b; }
+  .card:hover .detail { opacity:1; }
+  @media (prefers-reduced-motion: reduce) { *,*::before,*::after { transition:none !important; } }
+</style>
+<rect width="1000" height="430" fill="#0b0b0b"/>
+<text x="25" y="45" fill="#f2f1e9" font-family="Georgia,serif" font-size="34" font-style="italic">PLAYER MODES</text>
+<text x="975" y="44" text-anchor="end" fill="#b7b6af" font-family="monospace" font-size="14" letter-spacing="2">PASSIONS → PRACTICE</text>
+<g class="card" font-family="Arial,sans-serif">
+  <rect class="card-bg" x="25" y="70" width="465" height="155"/>
+  <text class="label" x="48" y="103" font-family="monospace" font-size="13" letter-spacing="2">01 / PHOTOGRAPHY</text>
+  <text class="title" x="48" y="144" font-family="Georgia,serif" font-size="29" font-weight="bold">FRAMES</text>
+  <text class="copy" x="48" y="177" font-size="17">I notice the small details that change</text>
+  <text class="copy" x="48" y="201" font-size="17">how an experience feels.</text>
+  <text class="detail" x="48" y="218" font-size="12">Photography trains my eye to see what others might miss.</text>
+  <path d="M410 136h36v28h-36zM418 130h12l5 6h-17z" fill="none" stroke="#d7ff00" stroke-width="3"/>
+  <circle cx="428" cy="150" r="7" fill="none" stroke="#d7ff00" stroke-width="3"/>
+</g>
+<g class="card" font-family="Arial,sans-serif">
+  <rect class="card-bg" x="510" y="70" width="465" height="155"/>
+  <text class="label" x="533" y="103" font-family="monospace" font-size="13" letter-spacing="2">02 / DRUMS</text>
+  <text class="title" x="533" y="144" font-family="Georgia,serif" font-size="29" font-weight="bold">BEATS</text>
+  <text class="copy" x="533" y="177" font-size="17">I listen for team rhythm and make</text>
+  <text class="copy" x="533" y="201" font-size="17">handoffs land in time.</text>
+  <text class="detail" x="533" y="218" font-size="12">Drumming helps me hear when a team is in sync.</text>
+  <path d="M892 156h10v-24h8v39h8v-28h8v19h8v-34h8v43h10" fill="none" stroke="#d7ff00" stroke-width="4"/>
+</g>
+<g class="card" font-family="Arial,sans-serif">
+  <rect class="card-bg" x="25" y="240" width="465" height="155"/>
+  <text class="label" x="48" y="273" font-family="monospace" font-size="13" letter-spacing="2">03 / MOTORBIKE</text>
+  <text class="title" x="48" y="314" font-family="Georgia,serif" font-size="29" font-weight="bold">ROUTES</text>
+  <text class="copy" x="48" y="347" font-size="17">I stay calm, read changing conditions</text>
+  <text class="copy" x="48" y="371" font-size="17">and find a way forward.</text>
+  <text class="detail" x="48" y="388" font-size="12">Riding teaches me to adapt without losing focus.</text>
+  <path d="M403 335c22-37 40-38 62-8" fill="none" stroke="#d7ff00" stroke-width="3" stroke-dasharray="6 6"/>
+  <circle cx="403" cy="335" r="5" fill="#f2f1e9"/><circle cx="465" cy="327" r="6" fill="#d7ff00"/>
+</g>
+<g class="card" font-family="Arial,sans-serif">
+  <rect class="card-bg" x="510" y="240" width="465" height="155"/>
+  <text class="label" x="533" y="273" font-family="monospace" font-size="13" letter-spacing="2">04 / WWOOFING</text>
+  <text class="title" x="533" y="314" font-family="Georgia,serif" font-size="29" font-weight="bold">FIELD NOTES</text>
+  <text class="copy" x="533" y="347" font-size="17">I learn a new context, pitch in and</text>
+  <text class="copy" x="533" y="371" font-size="17">adapt with the people doing the work.</text>
+  <text class="detail" x="533" y="388" font-size="12">WWOOFing reminds me to listen first, then help.</text>
+  <path d="M911 340c-1-25 4-43 19-59m-19 34c-15-1-23-8-22-20 14-1 22 6 22 20m1-12c4-13 12-20 24-19 0 12-9 19-24 19" fill="none" stroke="#d7ff00" stroke-width="3"/>
+</g>
+</svg>
