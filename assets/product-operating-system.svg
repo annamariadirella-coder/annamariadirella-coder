@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="t d">
 <title id="t">What shapes my work</title>
-<desc id="d">Photography, Drums, Motorbike and WWOOFing each shape the way I work.</desc>
+<desc id="d">I'm a photographer, drummer, motorbiker and woofer. Each shapes the way I work.</desc>
 <rect width="1000" height="430" fill="#0b0b0b"/>
 <text x="25" y="45" fill="#f2f1e9" font-family="monospace" font-size="34" font-style="italic">WHAT SHAPES MY WORK</text>
 <text x="975" y="44" text-anchor="end" fill="#b7b6af" font-family="monospace" font-size="14" letter-spacing="2">PASSIONS → PRACTICE</text>
@@ -9,7 +9,7 @@
   <rect x="25" y="70" width="465" height="155" fill="#161616" stroke="#5b5b54" stroke-width="2"/>
   <text x="48" y="103" fill="#b7b6af" font-size="13" letter-spacing="2">01 /</text>
   <a href="https://www.andirella.com/" target="_blank">
-    <text x="89" y="103" fill="#b7b6af" font-size="13" letter-spacing="2" text-decoration="underline">PHOTOGRAPHY</text>
+    <text x="89" y="103" fill="#b7b6af" font-size="13" letter-spacing="2" text-decoration="underline">I'M A PHOTOGRAPHER</text>
   </a>
   <path d="M50 132h29v21H50zM56 127h9l4 5H53z" fill="none" stroke="#d7ff00" stroke-width="2.5"/>
   <circle cx="64.5" cy="142.5" r="5" fill="none" stroke="#d7ff00" stroke-width="2.5"/>
@@ -21,7 +21,7 @@
 <!-- Drums -->
 <g font-family="monospace">
   <rect x="510" y="70" width="465" height="155" fill="#161616" stroke="#5b5b54" stroke-width="2"/>
-  <text x="533" y="103" fill="#b7b6af" font-size="13" letter-spacing="2">02 / DRUMS</text>
+  <text x="533" y="103" fill="#b7b6af" font-size="13" letter-spacing="2">02 / I'M A DRUMMER</text>
   <path d="M537 143v-10m7 16v-22m7 17v-13m7 19v-25m7 18v-11" fill="none" stroke="#d7ff00" stroke-width="3" stroke-linecap="round"/>
   <text x="592" y="145" fill="#f2f1e9" font-size="27" font-weight="bold">BEATS</text>
   <text x="533" y="177" fill="#b7b6af" font-size="17">I keep a steady beat, listen closely,</text>
@@ -31,7 +31,7 @@
 <!-- Motorbike -->
 <g font-family="monospace">
   <rect x="25" y="240" width="465" height="155" fill="#161616" stroke="#5b5b54" stroke-width="2"/>
-  <text x="48" y="273" fill="#b7b6af" font-size="13" letter-spacing="2">03 / MOTORBIKE</text>
+  <text x="48" y="273" fill="#b7b6af" font-size="13" letter-spacing="2">03 / I'M A MOTORBIKER</text>
   <path d="M51 308c6-11 13-14 25-12" fill="none" stroke="#d7ff00" stroke-width="2.5" stroke-dasharray="4 3"/>
   <circle cx="52" cy="308" r="3" fill="#f2f1e9"/><circle cx="76" cy="296" r="3" fill="#d7ff00"/>
   <text x="112" y="315" fill="#f2f1e9" font-size="27" font-weight="bold">ROUTES</text>
@@ -42,7 +42,7 @@
 <!-- WWOOFing -->
 <g font-family="monospace">
   <rect x="510" y="240" width="465" height="155" fill="#161616" stroke="#5b5b54" stroke-width="2"/>
-  <text x="533" y="273" fill="#b7b6af" font-size="13" letter-spacing="2">04 / WWOOFING</text>
+  <text x="533" y="273" fill="#b7b6af" font-size="13" letter-spacing="2">04 / I'M A WOOFER</text>
   <path d="M539 317c0-12 3-20 11-27m-11 20c-8 0-12-4-12-11 8 0 12 4 12 11m1-7c3-7 7-10 13-10 0 6-4 10-13 10" fill="none" stroke="#d7ff00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="592" y="315" fill="#f2f1e9" font-size="27" font-weight="bold">FIELD NOTES</text>
   <text x="533" y="347" fill="#b7b6af" font-size="17">I arrive in a new place, learn the routine</text>
