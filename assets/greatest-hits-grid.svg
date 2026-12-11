@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" role="img" aria-labelledby="title desc">
+<title id="title">Greatest Hits — selected projects</title>
+<desc id="desc">An album-style tracklist featuring Bias Hug and Fare Signal, with two data projects as B-sides.</desc>
+<rect width="1000" height="570" fill="#0b0b0b"/>
+<text x="46" y="62" fill="#f2f1e9" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="800" letter-spacing="3">GREATEST HITS</text>
+<text x="954" y="62" fill="#d7ff00" font-family="Arial,Helvetica,sans-serif" font-size="14" text-anchor="end" letter-spacing="2">SELECTED BUILDS  /  VOL. 01</text>
+<path d="M46 88H954" stroke="#d7ff00" stroke-width="4"/>
+<rect x="46" y="117" width="248" height="250" fill="#151515" stroke="#555550" stroke-width="2"/>
+<circle cx="170" cy="238" r="90" fill="#0b0b0b" stroke="#d7ff00" stroke-width="5"/>
+<circle cx="170" cy="238" r="66" fill="none" stroke="#64645f" stroke-width="2"/>
+<circle cx="170" cy="238" r="42" fill="none" stroke="#64645f" stroke-width="2"/>
+<circle cx="170" cy="238" r="16" fill="#d7ff00"/>
+<path d="M72 332H268" stroke="#f2f1e9" stroke-opacity=".35" stroke-width="2"/>
+<text x="72" y="356" fill="#d7ff00" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="2">ANNA DIRELLA  ·  SIDE PROJECTS</text>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="336" y="137" fill="#d7ff00" font-size="14" font-weight="700" letter-spacing="3">TRACK 01</text>
+  <text x="336" y="174" fill="#f2f1e9" font-size="29" font-weight="800">BIAS HUG</text>
+  <text x="336" y="204" fill="#a5a59d" font-size="17">A small K-pop pick-me-up for a blue day:</text>
+  <text x="336" y="229" fill="#a5a59d" font-size="17">a photo and a kind message.</text>
+  <path d="M336 253H954" stroke="#555550" stroke-width="2"/>
+  <text x="336" y="286" fill="#d7ff00" font-size="14" font-weight="700" letter-spacing="3">TRACK 02</text>
+  <text x="336" y="323" fill="#f2f1e9" font-size="29" font-weight="800">FARE SIGNAL</text>
+  <text x="336" y="353" fill="#a5a59d" font-size="17">A train-fare watcher that sends Telegram alerts.</text>
+  <text x="336" y="378" fill="#a5a59d" font-size="17">The public demo uses made-up data.</text>
+  <path d="M46 406H954" stroke="#f2f1e9" stroke-opacity=".35" stroke-width="2"/>
+  <text x="46" y="447" fill="#d7ff00" font-size="15" font-weight="700" letter-spacing="3">B-SIDES  /  DATA PROJECTS</text>
+  <text x="46" y="486" fill="#f2f1e9" font-size="19" font-weight="700">01  INDUSTRIAL INSURANCE LAKEHOUSE</text>
+  <text x="46" y="513" fill="#a5a59d" font-size="16">Claims, payments and risk in clear reporting layers.</text>
+  <text x="542" y="486" fill="#f2f1e9" font-size="19" font-weight="700">02  ENERGY OPERATIONS LAKEHOUSE</text>
+  <text x="542" y="513" fill="#a5a59d" font-size="16">Market, weather, grid and asset data together.</text>
+</g>
+<rect x="46" y="542" width="908" height="5" fill="#d7ff00"/>
+</svg>
