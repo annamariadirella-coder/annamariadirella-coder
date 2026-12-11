@@ -14,7 +14,7 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/349969cc05bb64c55437b0191f4fd4fc67ebef05/assets/product-operating-system.svg" alt="I'm a photographer, drummer, motorbiker and woofer. Each shapes the way I work." width="100%"></p>
 
-<p><img src="assets/things-ive-built.svg" alt="Things I've Built — Bonus Track with spaghetti illustration" width="100%"></p>
+<p><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/c7d1693602494e8779f3058fdbf8b6a462b2a298/assets/things-ive-built.svg" alt="Things I've Built — Bonus Track with spaghetti illustration" width="100%"></p>
 
 <table>
   <tr>
@@ -31,7 +31,7 @@
       <a href="https://annamariadirella-coder.github.io/fare-signal/"><img src="assets/fare-signal-demo-button.svg" alt="Try the Fare Signal demo"></a>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/cover-data-projects.svg" alt="Data lakehouse dashboard showing bronze, silver and gold layers and a reporting chart" width="100%">
+      <img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/408f57c98e405f5e9960ec0556b915bd116eed34/assets/cover-data-projects.svg" alt="Data lakehouse dashboard showing bronze, silver and gold layers and a reporting chart" width="100%">
       <p>Two lakehouse projects explore how to make complex operations easier to understand through connected data and clear reporting.</p>
       <a href="https://github.com/annamariadirella-coder/industrial-insurance-lakehouse-databricks-aws"><img src="assets/insurance-lakehouse-button.svg" alt="Insurance lakehouse project"></a><br>
       <a href="https://github.com/annamariadirella-coder/vattenfall-energy-operations-lakehouse"><img src="assets/energy-lakehouse-button.svg" alt="Energy lakehouse project"></a>
