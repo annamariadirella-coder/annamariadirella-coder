@@ -12,7 +12,7 @@
   </tr>
 </table>
 
-<p align="center"><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/12421ddd07474a9dfcb057d914b42c895309c32f/assets/product-operating-system.svg" alt="Photography helps me spot the details that shape an experience. Drumming helps me listen for team rhythm and coordinate handoffs. Motorcycling helps me stay calm and adapt as conditions change. WWOOFing helps me learn a new context and contribute hands-on." width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/0fba0427840c73a05caa00106d216f51c7ae83fb/assets/product-operating-system.svg" alt="Photography helps me spot the details that shape an experience. Drumming helps me listen for team rhythm and coordinate handoffs. Motorcycling helps me stay calm and adapt as conditions change. WWOOFing helps me learn a new context and contribute hands-on." width="100%"></p>
 
 ## GREATEST HITS
 
