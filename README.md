@@ -1,42 +1,47 @@
-<p align="center">
-  <img src="assets/portfolio-banner.svg" alt="Annamaria Dirella — Product Operations, automation and data. Turning complexity into a clear path forward." width="100%">
-</p>
-
 <table>
   <tr>
-    <td width="130" align="center">
-      <img src="https://avatars.githubusercontent.com/u/253892810?v=4" width="104" alt="Annamaria's profile photo">
+    <td width="210" align="center" valign="middle">
+      <img src="https://avatars.githubusercontent.com/u/253892810?v=4" width="185" alt="Annamaria Dirella">
       <br><sub>ANNA · BERLIN</sub>
     </td>
-    <td>
-      <strong>Product Operations · Strategy &amp; Operations · Automation</strong><br>
-      14+ years helping people, processes and products work better together, across music, games and more.
-      <br><br>
-      <a href="https://www.linkedin.com/in/annamariadirella/">LINKEDIN ↗</a> &nbsp;·&nbsp;
-      <a href="https://www.andirella.com/">PHOTOGRAPHY ↗</a>
+    <td valign="middle">
+      <img src="assets/player-one.svg" alt="Anna / Player One — Product Operations · Music · Video Games · Berlin" width="100%">
+      <p><strong>I make work clearer for people and teams.</strong><br>
+      Product Operations leader with 14+ years across music and video games, turning messy workflows into useful systems, better handoffs and experiences people can rely on.</p>
+      <p><a href="https://www.linkedin.com/in/annamariadirella/">LINKEDIN ↗</a> &nbsp;·&nbsp; <a href="https://www.andirella.com/">PHOTOGRAPHY ↗</a></p>
     </td>
   </tr>
 </table>
 
-## HOW I WORK
-
-<p align="center">
-  <img src="assets/product-operating-system.svg" alt="Photography helps me notice details and improve experiences; drumming helps me set team cadence; motorcycling helps me adapt through change; WWOOFing helps me learn context and make change stick." width="100%">
-</p>
+<p align="center"><img src="assets/product-operating-system.svg" alt="Photography helps me spot the details that shape an experience. Drumming helps me listen for team rhythm and coordinate handoffs. Motorcycling helps me stay calm and adapt as conditions change. WWOOFing helps me learn a new context and contribute hands-on." width="100%"></p>
 
 ## GREATEST HITS
 
-<p align="center">
-  <img src="assets/greatest-hits-grid.svg" alt="Bias Hug and Fare Signal, with two data projects as B-sides." width="100%">
-</p>
-
-**▶ Play the tracks:** [Bias Hug](https://github.com/annamariadirella-coder/kpop-comfort-pocket) · [Open the app](https://kpop-comfort-pocket.lovable.app) · [Fare Signal](https://github.com/annamariadirella-coder/fare-signal) · [Try the demo](https://annamariadirella-coder.github.io/fare-signal/)
-
-**🎚️ B-sides:** [Industrial Insurance Lakehouse](https://github.com/annamariadirella-coder/industrial-insurance-lakehouse-databricks-aws) · [Energy Operations Lakehouse](https://github.com/annamariadirella-coder/vattenfall-energy-operations-lakehouse)  
-*The data projects use synthetic or training data; the Energy Operations project is not affiliated with Vattenfall.*
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="assets/cover-bias-hug.svg" alt="Bias Hug project artwork: a heart in a lime green outline" width="100%">
+      <h3><a href="https://github.com/annamariadirella-coder/kpop-comfort-pocket">BIAS HUG ↗</a></h3>
+      <p>A small, thoughtful K-pop pick-me-up: one photo and a kind message for a blue day. A tiny product built around empathy and the moment someone needs it.</p>
+      <a href="https://kpop-comfort-pocket.lovable.app">OPEN THE APP →</a>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/cover-fare-signal.svg" alt="Fare Signal project artwork: a train route and signal" width="100%">
+      <h3><a href="https://github.com/annamariadirella-coder/fare-signal">FARE SIGNAL ↗</a></h3>
+      <p>A train-fare watcher that turns price changes into Telegram alerts, so useful information reaches you at the right moment. The public demo uses sample data.</p>
+      <a href="https://annamariadirella-coder.github.io/fare-signal/">TRY THE DEMO →</a>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/cover-data-projects.svg" alt="Data projects artwork: layered data blocks and a chart" width="100%">
+      <h3>DATA, MADE USEFUL</h3>
+      <p>Two lakehouse projects explore how to make complex operations easier to understand through connected data and clear reporting.</p>
+      <a href="https://github.com/annamariadirella-coder/industrial-insurance-lakehouse-databricks-aws">INSURANCE LAKEHOUSE →</a><br>
+      <a href="https://github.com/annamariadirella-coder/vattenfall-energy-operations-lakehouse">ENERGY LAKEHOUSE →</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-🍝 **Bonus track unlocked:** Spaghetti code, al dente.
-
-*Current build: learning AI agents and automations, one useful experiment at a time.*
+🍝 **Bonus track:** spaghetti code, al dente.<br>
+<sub>Currently learning AI agents and automations, and turning the useful bits into real experiments.</sub>
