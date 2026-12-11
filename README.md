@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/portfolio-banner.svg" alt="Annamaria Dirella. Product and Operations, Automation, Data. I make complex work easier to navigate." width="100%">
+  <img src="assets/portfolio-banner.svg" alt="Annamaria Dirella. Product Operations, Automation, Data. I make complex work easier to navigate." width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Annamaria 👋</h1>
