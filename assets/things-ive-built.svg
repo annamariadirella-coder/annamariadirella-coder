@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="58" viewBox="0 0 1000 58" role="img" aria-label="Things I've Built — Bonus Track with spaghetti illustration">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="58" viewBox="0 0 1000 58" role="img" aria-label="Things I've Built — without the spaghetti code, with a spaghetti illustration">
 <rect width="1000" height="58" fill="#0b0b0b"/>
 <text x="25" y="40" fill="#f2f1e9" font-family="monospace" font-size="34" font-weight="700">THINGS I'VE BUILT</text>
 <path d="M470 34H728" stroke="#d7ff00" stroke-width="4"/>
-<text x="754" y="38" fill="#d7ff00" font-family="monospace" font-size="13" font-weight="700" letter-spacing="1">BONUS TRACK</text>
+<text x="754" y="38" fill="#d7ff00" font-family="monospace" font-size="13" font-weight="700" letter-spacing="0.5">— without the spaghetti code</text>
 <g fill="none" stroke="#d7ff00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M933 49V31m-8 0v8m5-8v8m6-8v8m5-8v8"/>
-  <path d="M925 29c-4-4 3-6 0-10m6 10c-4-5 4-6 0-11m7 11c-4-4 3-7 0-11m6 11c-4-4 3-6 0-10"/>
-  <path d="M925 39c2 2 4 2 6 0m7 0c2 2 4 2 6 0"/>
+  <path d="M937 49V31m-8 0v8m5-8v8m6-8v8m5-8v8"/>
+  <path d="M929 29c-4-4 3-6 0-10m6 10c-4-5 4-6 0-11m7 11c-4-4 3-7 0-11m6 11c-4-4 3-6 0-10"/>
+  <path d="M929 39c2 2 4 2 6 0m7 0c2 2 4 2 6 0"/>
 </g>
 </svg>
