@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" role="img" aria-labelledby="t d">
 <title id="t">DATA / LAKEHOUSE</title>
 <desc id="d">A dark-mode data dashboard showing bronze, silver and gold data layers with an analytics chart for insurance and energy projects.</desc>
-<rect width="480" height="250" fill="#0b0b0b"/>
+<rect width="480" height="270" fill="#0b0b0b"/>
+<g transform="scale(1 1.08)">
 <path d="M18 18h28M18 18v28M462 18h-28M462 18v28M18 232h28M18 232v-28M462 232h-28M462 232v-28" stroke="#f2f1e9" stroke-width="3" opacity=".8"/>
 <text x="40" y="52" fill="#d7ff00" font-family="monospace" font-size="15" font-weight="700" letter-spacing="2">DATA / LAKEHOUSE</text>
 <text x="440" y="52" text-anchor="end" fill="#a5a59d" font-family="monospace" font-size="10" letter-spacing="1">INSURANCE · ENERGY</text>
@@ -20,4 +21,5 @@
 <circle cx="408" cy="150" r="3" fill="#d7ff00"/>
 <text x="40" y="222" fill="#f2f1e9" font-family="monospace" font-size="11" letter-spacing="1">RAW DATA  →  QUALITY  →  REPORTING</text>
 <path d="M40 232H440" stroke="#d7ff00" stroke-width="3"/>
+</g>
 </svg>
