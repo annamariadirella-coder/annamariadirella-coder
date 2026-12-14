@@ -18,19 +18,6 @@
 
 <table>
   <tr>
-    <td width="33%" valign="middle">
-      <img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/3ff02420828055e4bf2c6ea9906a48bb0ecd765c/assets/jobops-thumbnail.svg" alt="JobOps work in progress dashboard for reviewing and tracking job opportunities" width="100%">
-    </td>
-    <td valign="middle">
-      <p><strong><a href="https://github.com/annamariadirella-coder/apply-maybe-skip">JOBOPS · WORK IN PROGRESS ↗</a></strong></p>
-      <p>An open-source project for bringing job discovery, explainable screening and application tracking into one workflow. It includes a configurable vacancy collector; my live JOB1 setup, application tracker and personal data stay private.</p>
-      <p><img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat&logo=javascript&logoColor=white" alt="JavaScript" height="22"> <img src="https://img.shields.io/badge/Chrome_Extension-4285f4?style=flat&logo=googlechrome&logoColor=white" alt="Chrome extension" height="22"> <img src="https://img.shields.io/badge/Apps_Script-4285f4?style=flat&logo=googleappsscript&logoColor=white" alt="Google Apps Script" height="22"> <img src="https://img.shields.io/badge/Python-3776ab?style=flat&logo=python&logoColor=white" alt="Python" height="22"></p>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
     <td width="33%" valign="top">
       <img src="assets/bias-hug-thumbnail-clean.png" alt="Bias Hug project thumbnail" width="100%">
       <p><a href="https://github.com/annamariadirella-coder/kpop-comfort-pocket"><img src="assets/bias-hug-button.svg" alt="Bias Hug project on GitHub"></a></p>
