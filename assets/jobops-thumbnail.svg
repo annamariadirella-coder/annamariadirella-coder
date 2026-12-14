@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270" role="img" aria-labelledby="title desc">
+<title id="title">JobOps — job search workspace in progress</title>
+<desc id="desc">A dark job search dashboard for discovering roles, reviewing matches and tracking applications.</desc>
+<rect width="480" height="270" fill="#0b0b0b"/>
+<path d="M18 18h28M18 18v28M462 18h-28M462 18v28M18 252h28M18 252v-28M462 252h-28M462 252v-28" stroke="#f2f1e9" stroke-width="3" opacity=".8"/>
+<text x="40" y="52" fill="#d7ff00" font-family="monospace" font-size="24" font-weight="700" letter-spacing="2">JOBOPS</text>
+<text x="440" y="50" text-anchor="end" fill="#a5a59d" font-family="monospace" font-size="11" letter-spacing="1">WORK IN PROGRESS</text>
+<text x="40" y="77" fill="#f2f1e9" font-family="monospace" font-size="12">DISCOVER  →  REVIEW  →  TRACK</text>
+<rect x="40" y="94" width="400" height="125" fill="#141414" stroke="#44443f" stroke-width="2"/>
+<text x="58" y="117" fill="#a5a59d" font-family="monospace" font-size="10" letter-spacing="1">OPPORTUNITIES / 03 READY TO REVIEW</text>
+<path d="M58 129h364M58 159h364M58 189h364" stroke="#393934"/>
+<circle cx="70" cy="144" r="5" fill="#d7ff00"/>
+<text x="86" y="148" fill="#f2f1e9" font-family="monospace" font-size="12">PRODUCT OPERATIONS LEAD</text>
+<text x="408" y="148" text-anchor="end" fill="#d7ff00" font-family="monospace" font-size="10">REVIEW</text>
+<circle cx="70" cy="174" r="5" fill="#d7ff00"/>
+<text x="86" y="178" fill="#f2f1e9" font-family="monospace" font-size="12">OPERATIONS MANAGER</text>
+<text x="408" y="178" text-anchor="end" fill="#a5a59d" font-family="monospace" font-size="10">MAYBE</text>
+<circle cx="70" cy="204" r="5" fill="#d7ff00"/>
+<text x="86" y="208" fill="#f2f1e9" font-family="monospace" font-size="12">PROGRAMME LEAD</text>
+<text x="408" y="208" text-anchor="end" fill="#a5a59d" font-family="monospace" font-size="10">TRACKED</text>
+<text x="40" y="245" fill="#d7ff00" font-family="monospace" font-size="10" letter-spacing="1">LOCAL SCREENING · OPTIONAL APPS SCRIPT COLLECTOR</text>
+</svg>
