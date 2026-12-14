@@ -12,7 +12,7 @@
   </tr>
 </table>
 
-<p align="center"><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/5f300ac0b9a61e364fc1a1fdd5ed0c80ce3070d1/assets/product-operating-system.svg" alt="I'm a photographer, drummer, motorbiker and woofer. Each shapes the way I work." width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/416efbaa948a8215c4b01bd5ccd8b768373a0249/assets/product-operating-system.svg" alt="I'm a photographer, drummer, motorbiker and woofer. Each shapes the way I work." width="100%"></p>
 
 <p><img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/e684ee24fb59bcfd8022b0cf4128d10f8fd6241a/assets/things-ive-built.svg" alt="Things I've Built - without the spaghetti code 🍝" width="100%"></p>
 
