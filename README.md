@@ -18,26 +18,33 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <img src="assets/bias-hug-thumbnail-clean.png" alt="Bias Hug project thumbnail" width="100%">
       <p><a href="https://github.com/annamariadirella-coder/kpop-comfort-pocket"><img src="assets/bias-hug-button.svg" alt="Bias Hug project on GitHub"></a></p>
       <p>A small, thoughtful K-pop pick-me-up: one photo and a kind message for a blue day. A tiny product built around empathy and the moment someone needs it.</p>
       <p><img src="https://img.shields.io/badge/React-149eca?style=flat&logo=react&logoColor=white" alt="React" height="22"> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" height="22"> <img src="https://img.shields.io/badge/Tailwind_CSS-06b6d4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" height="22"> <img src="https://img.shields.io/badge/Firebase-dd2c00?style=flat&logo=firebase&logoColor=white" alt="Firebase" height="22"></p>
       <a href="https://kpop-comfort-pocket.lovable.app"><img src="assets/bias-hug-app-button.svg" alt="Open the Bias Hug app"></a>
     </td>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <img src="https://raw.githubusercontent.com/annamariadirella-coder/fare-signal/main/assets/video-poster.png" alt="Fare Signal project thumbnail" width="100%">
       <p><a href="https://github.com/annamariadirella-coder/fare-signal"><img src="assets/fare-signal-button.svg" alt="Fare Signal project on GitHub"></a></p>
       <p>A train-fare watcher that turns price changes into Telegram alerts, so useful information reaches you at the right moment.</p>
       <p><img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat&logo=javascript&logoColor=white" alt="JavaScript" height="22"> <img src="https://img.shields.io/badge/Telegram-26a5e4?style=flat&logo=telegram&logoColor=white" alt="Telegram" height="22"> <img src="https://img.shields.io/badge/GitHub_Actions-2088ff?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions" height="22"></p>
       <a href="https://annamariadirella-coder.github.io/fare-signal/"><img src="assets/fare-signal-demo-button.svg" alt="Try the Fare Signal demo"></a>
     </td>
-    <td width="33%" valign="top">
+    <td width="25%" valign="top">
       <img src="https://raw.githubusercontent.com/annamariadirella-coder/annamariadirella-coder/408f57c98e405f5e9960ec0556b915bd116eed34/assets/cover-data-projects.svg" alt="Data lakehouse dashboard showing bronze, silver and gold layers and a reporting chart" width="100%">
       <p>Two lakehouse projects explore how to make complex operations easier to understand through connected data and clear reporting.</p>
       <p><img src="https://img.shields.io/badge/Databricks-ff3621?style=flat&logo=databricks&logoColor=white" alt="Databricks" height="22"> <img src="https://img.shields.io/badge/AWS-232f3e?style=flat&logo=amazonaws&logoColor=white" alt="AWS" height="22"> <img src="https://img.shields.io/badge/PySpark-e25a1c?style=flat&logo=apachespark&logoColor=white" alt="PySpark" height="22"> <img src="https://img.shields.io/badge/SQL-4169e1?style=flat&logo=postgresql&logoColor=white" alt="SQL" height="22"></p>
       <a href="https://github.com/annamariadirella-coder/industrial-insurance-lakehouse-databricks-aws"><img src="assets/insurance-lakehouse-button.svg" alt="Insurance lakehouse project"></a><br>
       <a href="https://github.com/annamariadirella-coder/vattenfall-energy-operations-lakehouse"><img src="assets/energy-lakehouse-button.svg" alt="Energy lakehouse project"></a>
+    </td>
+    <td width="25%" valign="top">
+      <img src="https://raw.githubusercontent.com/annamariadirella-coder/royalty-matching-exceptions/main/assets/workflow-overview.jpg" alt="Royalty matching n8n workflow overview" width="100%">
+      <p><a href="https://github.com/annamariadirella-coder/royalty-matching-exceptions"><img src="https://img.shields.io/badge/Royalty_Matching-171916?style=flat&logo=github&logoColor=white" alt="Royalty Matching project on GitHub"></a></p>
+      <p>An n8n prototype that checks music usage reports against active ownership claims, uses AI for unclear notes, and routes exceptions for human review.</p>
+      <p><img src="https://img.shields.io/badge/n8n-ea4b71?style=flat&logo=n8n&logoColor=white" alt="n8n" height="22"> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat&logo=javascript&logoColor=white" alt="JavaScript in n8n Code nodes" height="22"> <img src="https://img.shields.io/badge/Groq-171916?style=flat&logoColor=white" alt="Groq" height="22"></p>
+      <a href="https://annamariadirella-coder.github.io/royalty-matching-exceptions/"><strong>▶ Watch the demo</strong></a>
     </td>
   </tr>
 </table>
