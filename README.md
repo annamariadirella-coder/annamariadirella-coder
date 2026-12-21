@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://raw.githubusercontent.com/annamariadirella-coder/royalty-matching-exceptions/main/assets/workflow-overview.jpg" alt="Royalty Matching n8n workflow overview" width="100%" height="190" style="width:100%;height:190px;object-fit:contain;object-position:center;background-color:#f0f1eb;border-radius:8px;">
+      <img src="https://raw.githubusercontent.com/annamariadirella-coder/royalty-matching-exceptions/main/assets/royalty-matching-thumbnail.webp" alt="Royalty Matching n8n workflow overview" width="100%" height="190" style="width:100%;height:190px;object-fit:contain;object-position:center;background-color:#f0f1eb;border-radius:8px;">
       <h3>Royalty Matching</h3>
       <p>An n8n prototype that checks music usage reports against active ownership claims, uses AI for unclear notes, and routes exceptions for human review.</p>
       <p><img src="https://img.shields.io/badge/n8n-ea4b71?style=flat&logo=n8n&logoColor=white" alt="n8n" height="22"> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat&logo=javascript&logoColor=white" alt="JavaScript in n8n Code nodes" height="22"> <img src="https://img.shields.io/badge/Groq-171916?style=flat&logoColor=white" alt="Groq" height="22"></p>
